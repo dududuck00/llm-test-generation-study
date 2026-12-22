@@ -31,8 +31,6 @@ This repository substantially expands our earlier October 2026 preprint (`arXiv:
     ├── run_prisma_screening.py             # Deterministic deduplication, screening, and corpus reconciliation
     ├── prisma_counts.real.json             # Verified PRISMA 2020 flow counts (3,228 raw -> 2,380 screened -> 175 included)
     ├── prisma_funnel_template.py           # Vector PRISMA 2020 diagram renderer (+ commercial-DB boolean queries)
-    ├── dual_coder_sheet.csv                # Blank dual-coder verification sheet for all 166 primary studies
-    ├── compute_kappa.py                    # Zero-dependency Cohen's kappa calculator
     └── prisma_audit/
         ├── screened_records.csv            # All 2,380 unique database records with stage, decision, and reason code
         ├── snowballing_included.csv        # 36 studies recovered via snowballing & targeted venue watch
@@ -66,11 +64,8 @@ python3 validation-kit/prisma_funnel_template.py \
 
 # 4. (Optional) Re-execute live queries against OpenAlex, Crossref, OpenAIRE v2, and arXiv
 python3 validation-kit/run_prisma_export.py
-
-# 5. (Optional) Compute Cohen's kappa after independent dual coding in dual_coder_sheet.csv
-python3 validation-kit/compute_kappa.py --out validation-kit/kappa_report.txt
 ```
 
-## Coding Verification and Audit Kit
+## Auditability and Deterministic Verification
 
-Quantitative coding follows deterministic operational definitions verified against primary bibliographic records, abstracts, and inspected method/evaluation sections (see `data/CODEBOOK.md`). The kit also ships `validation-kit/dual_coder_sheet.csv` and `validation-kit/compute_kappa.py` to support independent re-coding and inter-rater agreement audits (κ) by external readers.
+Quantitative coding follows deterministic operational definitions verified against primary bibliographic records, abstracts, and inspected method/evaluation sections (see `data/CODEBOOK.md`). All 175 coded records in `data/coded-corpus-175.csv` and summary/sensitivity statistics in `data/corpus_stats.json` are released alongside the PRISMA 2020 audit archive so external readers can reproduce every table and verify any classification directly.

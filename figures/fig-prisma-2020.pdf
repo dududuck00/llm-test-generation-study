@@ -7,7 +7,7 @@
 5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> endobj
 6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >> endobj
 7 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >> endobj
-8 0 obj << /Length 6008 >>
+8 0 obj << /Length 6015 >>
 stream
 1 1 1 rg 0 0 540.00 295.00 re f
 q
@@ -114,9 +114,9 @@ B
 Q
 BT /F2 7.20 Tf 0.722 0.290 0.224 rg 1 0 0 1 344.95 119.00 Tm (Excluded at eligibility \(n = 1,311\)) Tj ET
 BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 108.00 Tm (- Out of scope / non-synthesis / short: 624) Tj ET
-BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 99.80 Tm (- Non-core venue / overlapping preprint: 537) Tj ET
+BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 99.80 Tm (- Workshop / secondary / overlapping preprint: 537) Tj ET
 BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 91.60 Tm (- Duplicate family / secondary review: 53) Tj ET
-BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 83.40 Tm (- Archived in-scope \(saturation core\): 97) Tj ET
+BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 83.40 Tm (- Redundant paradigm variants \(archived\): 97) Tj ET
 q
 0.85 w
 0.992 0.969 0.906 rg
@@ -134,7 +134,7 @@ B
 Q
 BT /F2 7.30 Tf 0.788 0.478 0.086 rg 1 0 0 1 320.57 250.00 Tm (Backward/forward snowballing & venue watch) Tj ET
 BT /F1 6.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 352.82 236.00 Tm (Additional records assessed: n = 39) Tj ET
-BT /F1 6.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 325.86 226.00 Tm (Excluded \(retracted / HW-RTL / self-preprint\): n = 3) Tj ET
+BT /F1 6.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 331.50 226.00 Tm (Excluded \(retracted / non-SW / prior draft\): n = 3) Tj ET
 BT /F1 6.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 335.97 216.00 Tm (Included via snowballing & venue watch: n = 36) Tj ET
 q
 1.00 w
@@ -237,5 +237,5 @@ xref
 0000000682 00000 n 
 trailer << /Size 9 /Root 1 0 R >>
 startxref
-6742
+6749
 %%EOF

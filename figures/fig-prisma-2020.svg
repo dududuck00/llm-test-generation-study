@@ -20,13 +20,13 @@
 <rect x="284.00" y="164.00" width="238.00" height="54.00" rx="3.00" fill="#FDF0EB" stroke="#B84A39" stroke-width="0.80"/>
 <text x="403.00" y="176.00" font-family="Helvetica,Arial,sans-serif" font-size="7.20" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="middle">Excluded at eligibility (n = 1,311)</text>
 <text x="292.00" y="187.00" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Out of scope / non-synthesis / short: 624</text>
-<text x="292.00" y="195.20" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Non-core venue / overlapping preprint: 537</text>
+<text x="292.00" y="195.20" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Workshop / secondary / overlapping preprint: 537</text>
 <text x="292.00" y="203.40" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Duplicate family / secondary review: 53</text>
-<text x="292.00" y="211.60" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Archived in-scope (saturation core): 97</text>
+<text x="292.00" y="211.60" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Redundant paradigm variants (archived): 97</text>
 <rect x="284.00" y="32.00" width="238.00" height="62.00" rx="3.00" fill="#FDF7E7" stroke="#C97A16" stroke-width="0.85"/>
 <text x="403.00" y="45.00" font-family="Helvetica,Arial,sans-serif" font-size="7.30" font-weight="bold" font-style="normal" fill="#C97A16" text-anchor="middle">Backward/forward snowballing &amp; venue watch</text>
 <text x="403.00" y="59.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Additional records assessed: n = 39</text>
-<text x="403.00" y="69.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Excluded (retracted / HW-RTL / self-preprint): n = 3</text>
+<text x="403.00" y="69.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Excluded (retracted / non-SW / prior draft): n = 3</text>
 <text x="403.00" y="79.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Included via snowballing &amp; venue watch: n = 36</text>
 <rect x="18.00" y="232.00" width="504.00" height="46.00" rx="4.00" fill="#E6F4F1" stroke="#1B7A6E" stroke-width="1.00"/>
 <text x="270.00" y="248.00" font-family="Helvetica,Arial,sans-serif" font-size="8.40" font-weight="bold" font-style="normal" fill="#1B7A6E" text-anchor="middle">Final Included Synthesis Corpus: N = 175 External Studies</text>

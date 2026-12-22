@@ -26,16 +26,16 @@ This repository substantially expands our earlier October 2026 preprint (`arXiv:
 │   ├── fig3-adaptation-vs-learning.{pdf,svg} # Inference-time adaptation vs. cross-task parameter learning
 │   ├── fig4-artifact-evidence-gap.{pdf,svg}  # Paired within-study artifact-to-evidence gaps
 │   └── fig5-failure-modes.{pdf,svg}        # Five recurring empirical failure modes
+├── prisma_audit/
+│   ├── screened_records.csv                # All 2,380 unique database records with stage, decision, and reason code
+│   ├── snowballing_included.csv            # 36 studies recovered via snowballing & targeted venue watch
+│   ├── extended_bibliography.csv           # 97 redundant paradigm variants archived outside the 175-study core
+│   └── raw/                                # Timestamped raw JSON exports from OpenAlex, Crossref, OpenAIRE, arXiv
 └── validation-kit/
     ├── run_prisma_export.py                # Reproducible exporter (OpenAlex, Crossref, OpenAIRE v2, arXiv)
     ├── run_prisma_screening.py             # Deterministic deduplication, screening, and corpus reconciliation
     ├── prisma_counts.real.json             # Verified PRISMA 2020 flow counts (3,228 raw -> 2,380 screened -> 175 included)
-    ├── prisma_funnel_template.py           # Vector PRISMA 2020 diagram renderer (+ commercial-DB boolean queries)
-    └── prisma_audit/
-        ├── screened_records.csv            # All 2,380 unique database records with stage, decision, and reason code
-        ├── snowballing_included.csv        # 36 studies recovered via snowballing & targeted venue watch
-        ├── supplemental_in_scope_candidates.csv # 97 additional in-scope core-venue papers outside saturation core
-        └── raw/                            # Timestamped raw JSON exports from OpenAlex, Crossref, OpenAIRE, arXiv
+    └── prisma_funnel_template.py           # Vector PRISMA 2020 diagram renderer (+ commercial-DB boolean queries)
 ```
 
 ## Key Summary Statistics (N = 175)

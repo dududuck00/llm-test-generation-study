@@ -9,7 +9,7 @@ This codebook defines every attribute, category boundary, and coding decision ru
 | `num` | `001`–`175` | Stable integer record identifier across corpus files (`001`–`173` from the expanded register; `174` adds Huang et al.'s LLM fuzzing survey; `175` adds Lahami and Krichen's 2026 *Information and Software Technology* SLR). |
 | `bibkey` | ASCII key | Unique semantic BibTeX key (`firstauthorYYYYshortname`) matching `../references.bib`. |
 | `year` | `2020`–`2026` | Formal publication year for peer-reviewed venues, or initial public release year for preprints. |
-| `pub_status` | `Journal`, `Conference/Workshop`, `Preprint` | Peer-reviewed archival journal (including PACMSE/FSE/ISSTA issues), peer-reviewed conference/workshop proceedings, or unrefereed preprint/technical report. |
+| `pub_status` | `Journal`, `Conference/Workshop`, `Preprint` | Peer-reviewed archival journal (including PACMSE/FSE/ISSTA issues), peer-reviewed conference/workshop proceedings, or preprint/technical report. |
 | `community` | `SE`, `AI/ML/NLP`, `Security` | Primary venue community (or primary domain for preprints): Software Engineering (ICSE, FSE, ISSTA, ASE, TSE, TOSEM, IST, JSS, RE, AST, EASE, etc.), AI/ML/NLP (ICLR, NeurIPS, ICML, ACL, EMNLP, NAACL, IJCAI), or Systems & Security (USENIX Security, CCS, NDSS). |
 | `role` | `Method/System`, `Benchmark/Dataset`, `Empirical/Replication`, `Industrial Experience`, `Survey/Roadmap` | Primary scholarly contribution of the work. Studies contributing both a benchmark and baseline are coded by their dominant reusable artifact; industrial experience reports require deployment or practitioner evaluation inside production software workflows. |
 

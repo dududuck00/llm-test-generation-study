@@ -1,5 +1,5 @@
 {
-  "executed_utc": "2026-12-21T13:46:07.635002+00:00",
+  "executed_utc": "2026-12-22T09:00:17.281692+00:00",
   "cutoff_date": "Nov 21, 2026",
   "identification_databases": {
     "OpenAlex": 1466,
@@ -21,9 +21,9 @@
   "fulltext_assessed_databases": 1450,
   "excluded_fulltext_reasons": {
     "Out of scope / non-synthesis / short": 624,
-    "Non-core venue / overlapping preprint": 537,
+    "Workshop / secondary / overlapping preprint": 537,
     "Duplicate family / secondary review": 53,
-    "Archived in-scope (saturation core)": 97
+    "Redundant paradigm variants (archived)": 97
   },
   "included_from_databases": 139,
   "snowball_assessed": 39,

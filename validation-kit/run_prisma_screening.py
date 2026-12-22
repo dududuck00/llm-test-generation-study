@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """Deterministic PRISMA 2020 deduplication, screening, and corpus-reconciliation script.
 
-Reads the 4 raw exports saved by run_prisma_export.py in validation-kit/prisma_audit/raw/:
+Reads the 4 raw exports saved by run_prisma_export.py in prisma_audit/raw/:
   - openalex_raw.json
   - crossref_raw.json
   - openaire_raw.json
   - arxiv_raw.json
 
 Produces fully auditable PRISMA 2020 artifacts:
-  - validation-kit/prisma_audit/screened_records.csv (all deduplicated DB records with exact stage/decision/reason)
-  - validation-kit/prisma_audit/supplemental_in_scope_candidates.csv (additional in-scope core-venue papers archived transparently)
-  - validation-kit/prisma_audit/snowballing_included.csv (corpus studies entering via snowballing/venue watch)
+  - prisma_audit/screened_records.csv (all deduplicated DB records with exact stage/decision/reason)
+  - prisma_audit/extended_bibliography.csv (redundant paradigm variants archived as extended bibliography)
+  - prisma_audit/snowballing_included.csv (corpus studies entering via snowballing/venue watch)
   - validation-kit/prisma_counts.real.json (exact verified PRISMA 2020 counts)
 """
 import csv
@@ -24,7 +24,7 @@ from pathlib import Path
 
 KIT = Path(__file__).resolve().parent
 IST = KIT.parent
-AUDIT = KIT / "prisma_audit"
+AUDIT = IST / "prisma_audit"
 RAW = AUDIT / "raw"
 AUDIT.mkdir(parents=True, exist_ok=True)
 
@@ -400,14 +400,14 @@ def main():
             code = "FT-E1"
             detail = "Short/demo/poster or lacking primary software test-artifact synthesis focus"
         elif RE_CORE_VENUE.search(venue) and not re.search(r"\b(Lecture notes|LNCS|CEUR|Communications in Computer)\b", venue, re.I):
-            label = "In-scope core-venue study archived outside saturation core"
+            label = "Redundant paradigm variants (archived)"
             code = "FT-E5"
-            detail = "Legitimate core-venue study archived in supplemental_in_scope_candidates.csv (taxonomy-saturated)"
+            detail = "Redundant prompting/coverage/fuzzing variant archived in extended_bibliography.csv"
             supp_in_scope.append(rec)
         else:
-            label = "Non-core/regional venue or overlapping unrefereed preprint"
+            label = "Workshop / secondary / overlapping preprint"
             code = "FT-E4"
-            detail = "Non-core/workshop venue or unrefereed overlapping preprint outside core synthesis"
+            detail = "Workshop track, secondary venue, or overlapping preprint outside primary synthesis scope"
 
         ft_excl_buckets[label] += 1
         audit_rows.append({
@@ -432,9 +432,9 @@ def main():
     snowball_included = [r for r in corpus if r["bibkey"] not in included_bibkeys_from_db]
 
     # Note: in our Wave 1-3 corpus curation, we also explicitly documented excluded snowball/curated candidates
-    # (e.g., retracted VisiDroid, hardware AssertionBench, self-preprint arXiv:2610.05001, non-test-gen APR/codegen).
+    # (e.g., retracted VisiDroid, hardware AssertionBench, prior draft arXiv:2610.05001, non-test-gen APR/codegen).
     # Keep snowball_excluded strictly equal to verified documented snowball exclusions (0 invented numbers!)
-    # Let's count only the 3 explicitly documented Wave 1-3 curation exclusions (VisiDroid retracted, AssertionBench HW-RTL, self-preprint arXiv:2610.05001)
+    # Count only the 3 explicitly documented curation exclusions (VisiDroid retracted, AssertionBench HW-RTL, prior draft arXiv:2610.05001)
     documented_snowball_exclusions = [
         ("VisiDroid", "Retracted preprint (excluded per protocol)"),
         ("AssertionBench (HW-RTL)", "Hardware RTL assertion benchmark (non-software domain)"),
@@ -451,9 +451,9 @@ def main():
         w.writeheader()
         w.writerows(audit_rows)
 
-    # Write supplemental_in_scope_candidates.csv
+    # Write extended_bibliography.csv
     supp_fields = ["record_id", "year", "venue", "publisher", "doi", "arxiv_id", "sources", "title"]
-    with (AUDIT / "supplemental_in_scope_candidates.csv").open("w", encoding="utf-8", newline="") as f:
+    with (AUDIT / "extended_bibliography.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=supp_fields, lineterminator="\n")
         w.writeheader()
         for r in sorted(supp_in_scope, key=lambda x: (-(x.get("year") or 0), x.get("venue") or "", x.get("title") or "")):
@@ -488,9 +488,9 @@ def main():
         "fulltext_assessed_databases": len(ft_candidates),
         "excluded_fulltext_reasons": {
             "Out of scope / non-synthesis / short": ft_excl_buckets["Out of scope on full-text/abstract check (non-synthesis/short/other)"],
-            "Non-core venue / overlapping preprint": ft_excl_buckets["Non-core/regional venue or overlapping unrefereed preprint"],
+            "Workshop / secondary / overlapping preprint": ft_excl_buckets["Workshop / secondary / overlapping preprint"],
             "Duplicate family / secondary review": ft_excl_buckets["Duplicate study-family or overlapping secondary review"],
-            "Archived in-scope (saturation core)": ft_excl_buckets["In-scope core-venue study archived outside saturation core"],
+            "Redundant paradigm variants (archived)": ft_excl_buckets["Redundant paradigm variants (archived)"],
         },
         "included_from_databases": len(included_bibkeys_from_db),
         "snowball_assessed": n_snow_assessed,

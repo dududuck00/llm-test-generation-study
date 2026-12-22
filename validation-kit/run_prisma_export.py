@@ -9,7 +9,7 @@ scholarly indexes covering 2020-01-01 through 2026-11-21:
   4. Crossref DOI Registry (ACM, IEEE, Elsevier, Springer top-ranked harvest)
 
 Saves exact query logs, timestamps, and raw JSON records into:
-  validation-kit/prisma_audit/raw/
+  prisma_audit/raw/
 """
 import datetime as dt
 import json
@@ -21,7 +21,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-RAW_DIR = ROOT / "prisma_audit" / "raw"
+RAW_DIR = ROOT.parent / "prisma_audit" / "raw"
 RAW_DIR.mkdir(parents=True, exist_ok=True)
 
 UA = {"User-Agent": "IST-Secondary-Study-PRISMA/1.0 (mailto:liangyunhao22@mails.ucas.ac.cn)"}

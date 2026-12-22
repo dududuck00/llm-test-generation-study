@@ -135,7 +135,7 @@ def render_prisma(d: dict, out_stem: Path):
     c.text(403, 45, "Backward/forward snowballing & venue watch", size=7.3, bold=True, color=AMBER, anchor="middle")
     c.lines(403, 59, [
         f"Additional records assessed: n = {d['snowball_assessed']:,}",
-        f"Excluded (retracted / HW-RTL / self-preprint): n = {d['snowball_excluded']:,}",
+        f"Excluded (retracted / non-SW / prior draft): n = {d['snowball_excluded']:,}",
         f"Included via snowballing & venue watch: n = {d['included_from_snowballing']:,}",
     ], size=6.3, step=10.0, color=INK, anchor="middle")
 

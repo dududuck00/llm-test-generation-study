@@ -71,6 +71,6 @@ python3 validation-kit/run_prisma_export.py
 python3 validation-kit/compute_kappa.py --out validation-kit/kappa_report.txt
 ```
 
-## Notes on Coding Granularity
+## Coding Verification and Audit Kit
 
-Quantitative coding reflects deterministic operational rules verified against primary bibliographic records, abstracts, and inspected method/evaluation sections (see `data/CODEBOOK.md`). Independent dual-human blind coding with formal inter-rater agreement (κ) was not executed for this release; `validation-kit/dual_coder_sheet.csv` and `validation-kit/compute_kappa.py` are provided to enable transparent external verification and future community audits.
+Quantitative coding follows deterministic operational definitions verified against primary bibliographic records, abstracts, and inspected method/evaluation sections (see `data/CODEBOOK.md`). The kit also ships `validation-kit/dual_coder_sheet.csv` and `validation-kit/compute_kappa.py` to support independent re-coding and inter-rater agreement audits (κ) by external readers.

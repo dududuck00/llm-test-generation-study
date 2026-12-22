@@ -1,0 +1,37 @@
+num,bibkey,short_name,year,pub_status,community,setting,title,source_url
+010,yang2026telpa,TELPA,2026,Journal,SE,Unit & Repository,Advancing Code Coverage: Incorporating Program Analysis with Large Language Models,https://arxiv.org/abs/2404.04966
+030,arora2024ragtag,RAGTAG,2024,Conference/Workshop,SE,Requirements & Acceptance,Generating Test Scenarios from NL Requirements using Retrieval-Augmented LLMs: An Industrial Study,https://arxiv.org/abs/2404.12772
+036,endres2024nl2postcond,nl2postcond,2024,Journal,SE,Oracle & Assertion,Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions?,https://arxiv.org/abs/2310.01831
+037,huang2025nexus,Nexus,2025,Preprint,SE,Oracle & Assertion,Nexus: Execution-Grounded Multi-Agent Test Oracle Synthesis,https://arxiv.org/abs/2510.26423
+038,dinella2022toga,TOGA,2022,Conference/Workshop,SE,Oracle & Assertion,TOGA: A Neural Method for Test Oracle Generation,https://arxiv.org/abs/2109.09262
+043,molinelli2025tratto,Tratto,2025,Journal,SE,Oracle & Assertion,Tratto: A Neuro-Symbolic Approach to Deriving Axiomatic Test Oracles,https://arxiv.org/abs/2504.04251
+049,li2026testprism,TestPrism,2026,Preprint,SE,Oracle & Assertion,TestPrism: Rethinking Test Evaluation Beyond a Single Reference,https://arxiv.org/html/2610.12289v2
+058,he2025pgs,PGS,2025,Preprint,SE,Property & Metamorphic,Effective LLM Code Refinement via Property-Oriented and Structurally Minimal Feedback,https://arxiv.org/abs/2506.18315
+061,ahmed2025otter,Otter,2025,Conference/Workshop,AI/ML/NLP,Issue Repro & Discovery,Otter: Generating Tests from Issues to Validate SWE Patches,https://proceedings.mlr.press/v267/ahmed25b.html
+063,ahmed2026eotterpp,eOtterPP,2026,Conference/Workshop,SE,Issue Repro & Discovery,Heterogeneous Prompting and Execution Feedback for SWE Issue Test Generation and Selection,https://hirzels.com/martin/papers/icse26-eotter.pdf
+065,ahmed2026tddbenchjava,TDDBenchJava,2026,Preprint,SE,Issue Repro & Discovery,Reproduction Test Generation for Java SWE Issues,https://arxiv.org/abs/2605.04320
+067,kitsios2025blast,BLAST,2025,Conference/Workshop,SE,Issue Repro & Discovery,Automated Generation of Issue-Reproducing Tests by Combining LLMs and Search-Based Testing,https://arxiv.org/abs/2509.01616
+068,filippelli2026failreprotax,FailReproTax,2026,Conference/Workshop,SE,Issue Repro & Discovery,A Taxonomy of Failing Bug Reproduction Tests on SWT-Bench,https://arxiv.org/abs/2611.13395
+076,wang2026testevobench,TestEvoBench,2026,Preprint,SE,PR Regression & Evolution,TestEvo-Bench: An Executable and Live Benchmark for Test and Code Co-Evolution,https://arxiv.org/abs/2607.02469
+089,yu2025utboost,UTBoost,2025,Conference/Workshop,AI/ML/NLP,Issue Repro & Discovery,UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench,https://aclanthology.org/2025.acl-long.189/
+095,tufano2020athenatest,AthenaTest,2020,Preprint,AI/ML/NLP,Learned Generators,Unit Test Case Generation with Transformers and Focal Context,https://arxiv.org/abs/2009.05617
+097,nie2023teco,TeCo,2023,Conference/Workshop,SE,Learned Generators,Learning Deep Semantics for Test Completion,https://arxiv.org/abs/2302.10166
+107,he2024unitsyn,UniTSyn,2024,Conference/Workshop,SE,Learned Generators,UniTSyn: A Large-Scale Dataset Capable of Enhancing the Prowess of Large Language Models for Program Testing,https://arxiv.org/abs/2402.03396
+114,sung2025logicase,LogiCase,2025,Conference/Workshop,AI/ML/NLP,Algorithmic & RL Verifiers,LogiCase: Effective Test Case Generation from Logical Description in Competitive Programming,https://www.ijcai.org/proceedings/2025/861
+115,chen2022codet,CodeT,2022,Preprint,AI/ML/NLP,Algorithmic & RL Verifiers,CodeT: Code Generation with Generated Tests,https://arxiv.org/abs/2207.10397
+116,fakhoury2024ticoder,TiCoder,2024,Journal,SE,Algorithmic & RL Verifiers,LLM-Based Test-Driven Interactive Code Generation: User Study and Empirical Evaluation,https://arxiv.org/abs/2404.10100
+121,he2026hardtestgen,HARDTESTGEN,2026,Conference/Workshop,AI/ML/NLP,Algorithmic & RL Verifiers,HARDTESTGEN: A High-Quality RL Verifier Generation Pipeline for LLM Algorithmic Coding,https://arxiv.org/abs/2505.24098
+124,gorinski2023actorcritictest,ActorCriticTest,2023,Conference/Workshop,AI/ML/NLP,Algorithmic & RL Verifiers,Automatic Unit Test Data Generation and Actor-Critic Reinforcement Learning for Code Synthesis,https://aclanthology.org/2023.findings-emnlp.28/
+125,kato2026gtdd,GTDD,2026,Preprint,AI/ML/NLP,Algorithmic & RL Verifiers,GTDD: Generative Test-Driven Development for AI Coding Agents with Adversarial Testing,https://arxiv.org/abs/2610.02952
+138,shahgir2025lelante,LELANTE,2025,Conference/Workshop,SE,"API, Service & GUI",LELANTE: LEveraging LLM for Automated ANdroid TEsting,https://arxiv.org/abs/2504.20896
+139,dhulipala2026tessara,TESSARA,2026,Preprint,SE,"API, Service & GUI",Step-Aligned Script Generation with Verification and Recovery for Web Automation Testing,https://arxiv.org/abs/2610.25601
+140,peng2026stateportal,StatePortal,2026,Preprint,SE,"API, Service & GUI",StatePortal: Agentic Checkpoint Synthesis for Testing Deep States in Interactive Software,https://arxiv.org/abs/2611.23257
+145,berndt2026dbflakiness,DBFlakiness,2026,Conference/Workshop,SE,Unit & Repository,On the Flakiness of LLM-Generated Tests for Industrial and Open-Source Database Management Systems,https://arxiv.org/abs/2601.08998
+158,deng2023fuzzgpt,FuzzGPT,2023,Preprint,Security,Fuzzing & Input Infra,Large Language Models are Edge-Case Fuzzers: Testing Deep Learning Libraries via FuzzGPT,https://arxiv.org/abs/2304.02014
+161,lyu2024promptfuzz,PromptFuzz,2024,Conference/Workshop,Security,Fuzzing & Input Infra,Prompt Fuzzing for Fuzz Driver Generation,https://arxiv.org/abs/2312.17677
+162,chen2025elfuzz,ELFuzz,2025,Conference/Workshop,Security,Fuzzing & Input Infra,ELFuzz: Efficient Input Generation via LLM-driven Synthesis Over Fuzzer Space,https://www.usenix.org/conference/usenixsecurity25/presentation/chen-chuyang
+163,wang2026bulbasaur,Bulbasaur,2026,Conference/Workshop,Security,Fuzzing & Input Infra,Bulbasaur: Branch-Guided Online Mutator Generation for Greybox Fuzzing,https://www.usenix.org/conference/usenixsecurity26/presentation/wang-yiyi
+167,wang2024wangsurvey,WangSurvey,2024,Journal,SE,Survey/Roadmap,"Software Testing with Large Language Models: Survey, Landscape, and Vision",https://arxiv.org/abs/2307.07221
+170,augusto2025augustoroadmap,AugustoRoadmap,2025,Preprint,SE,Survey/Roadmap,Large Language Models for Software Testing: A Research Roadmap,https://arxiv.org/abs/2509.25043
+171,yang2026yangreqsurvey,YangReqSurvey,2026,Journal,SE,Survey/Roadmap,Requirements-Based Test Generation: A Comprehensive Survey,https://arxiv.org/abs/2505.02015
+175,lahami2026genaitestarch,LahamiIST2026,2026,Journal,SE,Survey/Roadmap,Architectural perspectives on GenAI-driven software testing systems: A systematic literature review,https://doi.org/10.1016/j.infsof.2026.108246

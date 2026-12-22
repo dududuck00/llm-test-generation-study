@@ -1,0 +1,50 @@
+{
+  "executed_utc": "2026-12-21T13:46:07.635002+00:00",
+  "cutoff_date": "Nov 21, 2026",
+  "identification_databases": {
+    "OpenAlex": 1466,
+    "Crossref": 600,
+    "OpenAIRE": 597,
+    "arXiv": 565
+  },
+  "records_identified_databases": 3228,
+  "duplicates_removed": 848,
+  "records_screened_title_abstract": 2380,
+  "excluded_title_abstract": 930,
+  "excluded_title_abstract_breakdown": {
+    "TA-E5": 31,
+    "TA-E4": 128,
+    "TA-E3": 318,
+    "TA-E1": 154,
+    "TA-E2": 299
+  },
+  "fulltext_assessed_databases": 1450,
+  "excluded_fulltext_reasons": {
+    "Out of scope / non-synthesis / short": 624,
+    "Non-core venue / overlapping preprint": 537,
+    "Duplicate family / secondary review": 53,
+    "Archived in-scope (saturation core)": 97
+  },
+  "included_from_databases": 139,
+  "snowball_assessed": 39,
+  "snowball_excluded": 3,
+  "snowball_excluded_items": [
+    [
+      "VisiDroid",
+      "Retracted preprint (excluded per protocol)"
+    ],
+    [
+      "AssertionBench (HW-RTL)",
+      "Hardware RTL assertion benchmark (non-software domain)"
+    ],
+    [
+      "arXiv:2610.05001 (prior draft)",
+      "Earlier 95-record preprint of this same work (self-citation excluded)"
+    ]
+  ],
+  "included_from_snowballing": 36,
+  "total_included": 175,
+  "primary_studies": 166,
+  "secondary_studies": 9,
+  "peer_reviewed": 124
+}

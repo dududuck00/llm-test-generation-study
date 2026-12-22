@@ -1,0 +1,241 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 540.00 295.00] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R /F4 7 0 R >> >> /Contents 8 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >> endobj
+7 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >> endobj
+8 0 obj << /Length 6008 >>
+stream
+1 1 1 rg 0 0 540.00 295.00 re f
+q
+0.80 w
+1.000 1.000 1.000 rg
+0.863 0.894 0.925 RG
+10.00 6.00 m
+530.00 6.00 l
+532.21 6.00 534.00 7.79 534.00 10.00 c
+534.00 285.00 l
+534.00 287.21 532.21 289.00 530.00 289.00 c
+10.00 289.00 l
+7.79 289.00 6.00 287.21 6.00 285.00 c
+6.00 10.00 l
+6.00 7.79 7.79 6.00 10.00 6.00 c h
+B
+Q
+BT /F2 9.00 Tf 0.122 0.306 0.475 rg 1 0 0 1 16.00 274.00 Tm (PRISMA 2020 Study Identification, Screening, and Inclusion Flow) Tj ET
+BT /F3 7.20 Tf 0.353 0.420 0.486 rg 1 0 0 1 460.93 274.00 Tm (Cutoff: Nov 21, 2026) Tj ET
+q
+0.90 w
+0.918 0.949 0.980 rg
+0.122 0.306 0.475 RG
+21.00 201.00 m
+255.00 201.00 l
+256.66 201.00 258.00 202.34 258.00 204.00 c
+258.00 260.00 l
+258.00 261.66 256.66 263.00 255.00 263.00 c
+21.00 263.00 l
+19.34 263.00 18.00 261.66 18.00 260.00 c
+18.00 204.00 l
+18.00 202.34 19.34 201.00 21.00 201.00 c h
+B
+Q
+BT /F2 7.40 Tf 0.122 0.306 0.475 rg 1 0 0 1 53.48 250.00 Tm (Records identified from databases \(n = 3,228\)) Tj ET
+BT /F1 6.50 Tf 0.118 0.176 0.231 rg 1 0 0 1 89.48 236.00 Tm (OpenAlex: 1,466   |   Crossref: 600) Tj ET
+BT /F1 6.50 Tf 0.118 0.176 0.231 rg 1 0 0 1 94.74 226.00 Tm (OpenAIRE: 597   |   arXiv: 565) Tj ET
+BT /F3 6.40 Tf 0.353 0.420 0.486 rg 1 0 0 1 72.05 211.00 Tm (Duplicates removed prior to screening: n = 848) Tj ET
+q
+0.85 w
+1.000 1.000 1.000 rg
+0.122 0.306 0.475 RG
+21.00 147.00 m
+255.00 147.00 l
+256.66 147.00 258.00 148.34 258.00 150.00 c
+258.00 182.00 l
+258.00 183.66 256.66 185.00 255.00 185.00 c
+21.00 185.00 l
+19.34 185.00 18.00 183.66 18.00 182.00 c
+18.00 150.00 l
+18.00 148.34 19.34 147.00 21.00 147.00 c h
+B
+Q
+BT /F2 7.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 55.73 170.00 Tm (Records screened \(title & abstract\): n = 2,380) Tj ET
+BT /F1 6.40 Tf 0.353 0.420 0.486 rg 1 0 0 1 72.62 157.00 Tm (Deterministic topical eligibility criteria applied) Tj ET
+q
+0.80 w
+0.992 0.941 0.922 rg
+0.722 0.290 0.224 RG
+287.00 147.00 m
+519.00 147.00 l
+520.66 147.00 522.00 148.34 522.00 150.00 c
+522.00 182.00 l
+522.00 183.66 520.66 185.00 519.00 185.00 c
+287.00 185.00 l
+285.34 185.00 284.00 183.66 284.00 182.00 c
+284.00 150.00 l
+284.00 148.34 285.34 147.00 287.00 147.00 c h
+B
+Q
+BT /F2 7.20 Tf 0.722 0.290 0.224 rg 1 0 0 1 344.10 170.00 Tm (Excluded at title/abstract: n = 930) Tj ET
+BT /F1 6.10 Tf 0.118 0.176 0.231 rg 1 0 0 1 322.45 157.00 Tm (Non-research, no LLM/test focus, non-SW, LLM-as-SUT) Tj ET
+q
+0.85 w
+1.000 1.000 1.000 rg
+0.122 0.306 0.475 RG
+21.00 93.00 m
+255.00 93.00 l
+256.66 93.00 258.00 94.34 258.00 96.00 c
+258.00 128.00 l
+258.00 129.66 256.66 131.00 255.00 131.00 c
+21.00 131.00 l
+19.34 131.00 18.00 129.66 18.00 128.00 c
+18.00 96.00 l
+18.00 94.34 19.34 93.00 21.00 93.00 c h
+B
+Q
+BT /F2 7.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 66.37 116.00 Tm (Reports assessed for eligibility: n = 1,450) Tj ET
+BT /F2 6.60 Tf 0.106 0.478 0.431 rg 1 0 0 1 76.77 103.00 Tm (Included from database search: n = 139) Tj ET
+q
+0.80 w
+0.992 0.941 0.922 rg
+0.722 0.290 0.224 RG
+287.00 77.00 m
+519.00 77.00 l
+520.66 77.00 522.00 78.34 522.00 80.00 c
+522.00 128.00 l
+522.00 129.66 520.66 131.00 519.00 131.00 c
+287.00 131.00 l
+285.34 131.00 284.00 129.66 284.00 128.00 c
+284.00 80.00 l
+284.00 78.34 285.34 77.00 287.00 77.00 c h
+B
+Q
+BT /F2 7.20 Tf 0.722 0.290 0.224 rg 1 0 0 1 344.95 119.00 Tm (Excluded at eligibility \(n = 1,311\)) Tj ET
+BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 108.00 Tm (- Out of scope / non-synthesis / short: 624) Tj ET
+BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 99.80 Tm (- Non-core venue / overlapping preprint: 537) Tj ET
+BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 91.60 Tm (- Duplicate family / secondary review: 53) Tj ET
+BT /F1 6.00 Tf 0.118 0.176 0.231 rg 1 0 0 1 292.00 83.40 Tm (- Archived in-scope \(saturation core\): 97) Tj ET
+q
+0.85 w
+0.992 0.969 0.906 rg
+0.788 0.478 0.086 RG
+287.00 201.00 m
+519.00 201.00 l
+520.66 201.00 522.00 202.34 522.00 204.00 c
+522.00 260.00 l
+522.00 261.66 520.66 263.00 519.00 263.00 c
+287.00 263.00 l
+285.34 263.00 284.00 261.66 284.00 260.00 c
+284.00 204.00 l
+284.00 202.34 285.34 201.00 287.00 201.00 c h
+B
+Q
+BT /F2 7.30 Tf 0.788 0.478 0.086 rg 1 0 0 1 320.57 250.00 Tm (Backward/forward snowballing & venue watch) Tj ET
+BT /F1 6.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 352.82 236.00 Tm (Additional records assessed: n = 39) Tj ET
+BT /F1 6.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 325.86 226.00 Tm (Excluded \(retracted / HW-RTL / self-preprint\): n = 3) Tj ET
+BT /F1 6.30 Tf 0.118 0.176 0.231 rg 1 0 0 1 335.97 216.00 Tm (Included via snowballing & venue watch: n = 36) Tj ET
+q
+1.00 w
+0.902 0.957 0.945 rg
+0.106 0.478 0.431 RG
+22.00 17.00 m
+518.00 17.00 l
+520.21 17.00 522.00 18.79 522.00 21.00 c
+522.00 59.00 l
+522.00 61.21 520.21 63.00 518.00 63.00 c
+22.00 63.00 l
+19.79 63.00 18.00 61.21 18.00 59.00 c
+18.00 21.00 l
+18.00 18.79 19.79 17.00 22.00 17.00 c h
+B
+Q
+BT /F2 8.40 Tf 0.106 0.478 0.431 rg 1 0 0 1 152.25 47.00 Tm (Final Included Synthesis Corpus: N = 175 External Studies) Tj ET
+BT /F1 6.90 Tf 0.118 0.176 0.231 rg 1 0 0 1 122.55 33.00 Tm (Primary Studies: 166  |  Prior Secondary Studies/Roadmaps: 9  |  Peer-Reviewed: 124 \(70.9%\)) Tj ET
+q
+0.122 0.306 0.475 RG 0.85 w 1 J 1 j
+138.00 201.00 m
+138.00 185.00 l
+S Q
+q
+0.122 0.306 0.475 rg
+136.04 189.38 m
+138.00 185.00 l
+139.96 189.38 l
+h f Q
+q
+0.722 0.290 0.224 RG 0.85 w 1 J 1 j
+258.00 166.00 m
+284.00 166.00 l
+S Q
+q
+0.722 0.290 0.224 rg
+279.62 164.04 m
+284.00 166.00 l
+279.62 167.96 l
+h f Q
+q
+0.122 0.306 0.475 RG 0.85 w 1 J 1 j
+138.00 147.00 m
+138.00 131.00 l
+S Q
+q
+0.122 0.306 0.475 rg
+136.04 135.38 m
+138.00 131.00 l
+139.96 135.38 l
+h f Q
+q
+0.722 0.290 0.224 RG 0.85 w 1 J 1 j
+258.00 112.00 m
+284.00 112.00 l
+S Q
+q
+0.722 0.290 0.224 rg
+279.62 110.04 m
+284.00 112.00 l
+279.62 113.96 l
+h f Q
+q
+0.106 0.478 0.431 RG 1.00 w 1 J 1 j
+138.00 93.00 m
+138.00 63.00 l
+S Q
+q
+0.106 0.478 0.431 rg
+136.00 67.47 m
+138.00 63.00 l
+140.00 67.47 l
+h f Q
+q
+0.788 0.478 0.086 RG 0.90 w 1 J 1 j
+[3 2] 0 d
+522.00 232.00 m
+530.00 232.00 l
+530.00 40.00 l
+522.00 40.00 l
+S Q
+q
+0.788 0.478 0.086 rg
+526.41 41.97 m
+522.00 40.00 l
+526.41 38.03 l
+h f Q
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000283 00000 n 
+0000000380 00000 n 
+0000000482 00000 n 
+0000000587 00000 n 
+0000000682 00000 n 
+trailer << /Size 9 /Root 1 0 R >>
+startxref
+6742
+%%EOF

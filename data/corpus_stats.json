@@ -1,0 +1,358 @@
+{
+  "total": 175,
+  "surveys": 9,
+  "primary": 166,
+  "primary_peer_reviewed": 119,
+  "primary_preprint": 47,
+  "by_year": {
+    "2020": 1,
+    "2022": 2,
+    "2023": 9,
+    "2024": 26,
+    "2025": 56,
+    "2026": 81
+  },
+  "by_year_pub": {
+    "2020": {
+      "Preprint": 1
+    },
+    "2022": {
+      "Conference/Workshop": 1,
+      "Preprint": 1
+    },
+    "2023": {
+      "Conference/Workshop": 7,
+      "Preprint": 2
+    },
+    "2024": {
+      "Journal": 8,
+      "Conference/Workshop": 14,
+      "Preprint": 4
+    },
+    "2025": {
+      "Journal": 10,
+      "Preprint": 15,
+      "Conference/Workshop": 31
+    },
+    "2026": {
+      "Preprint": 28,
+      "Journal": 19,
+      "Conference/Workshop": 34
+    }
+  },
+  "by_pub_status": {
+    "Journal": 37,
+    "Conference/Workshop": 87,
+    "Preprint": 51
+  },
+  "by_community": {
+    "SE": 131,
+    "AI/ML/NLP": 35,
+    "Security": 9
+  },
+  "by_role": {
+    "Method/System": 111,
+    "Empirical/Replication": 20,
+    "Benchmark/Dataset": 23,
+    "Industrial Experience": 12,
+    "Survey/Roadmap": 9
+  },
+  "by_setting": {
+    "Unit & Repository": 51,
+    "Requirements & Acceptance": 9,
+    "Oracle & Assertion": 16,
+    "Property & Metamorphic": 8,
+    "Issue Repro & Discovery": 14,
+    "PR Regression & Evolution": 12,
+    "Learned Generators": 16,
+    "Algorithmic & RL Verifiers": 15,
+    "API, Service & GUI": 15,
+    "Fuzzing & Input Infra": 10
+  },
+  "by_artifact": {
+    "Executable Unit/Suite": 86,
+    "Scenario/Spec": 3,
+    "Oracle/Assertion": 16,
+    "Property/MR": 8,
+    "Repro/Discovery Test": 14,
+    "Regression/Migrated Test": 12,
+    "Input Grammar": 2,
+    "API/Integration Test": 8,
+    "Mock/Env/Checkpoint": 2,
+    "GUI Action/Script": 5,
+    "Input Program": 4,
+    "Fuzz Driver/Generator": 6
+  },
+  "by_info_access": {
+    "Code-Conditioned": 90,
+    "Spec/NL-Only": 14,
+    "Spec+Context/Hybrid": 38,
+    "Issue/Change-Diff": 21,
+    "Live UI State": 3
+  },
+  "by_oracle_src": {
+    "Impl/Regression": 95,
+    "Spec/Multi-Impl": 15,
+    "Candidate-Consensus": 6,
+    "Property/MR": 9,
+    "Differential/F2P": 15,
+    "Reference/Gold-Pool": 15,
+    "Human-Interactive": 1,
+    "Crash/Sanitizer": 10
+  },
+  "setting_x_oracle": {
+    "API, Service & GUI": {
+      "Spec/Multi-Impl": 2,
+      "Impl/Regression": 12,
+      "Property/MR": 1
+    },
+    "Algorithmic & RL Verifiers": {
+      "Reference/Gold-Pool": 10,
+      "Impl/Regression": 2,
+      "Candidate-Consensus": 1,
+      "Human-Interactive": 1,
+      "Spec/Multi-Impl": 1
+    },
+    "Fuzzing & Input Infra": {
+      "Crash/Sanitizer": 10
+    },
+    "Issue Repro & Discovery": {
+      "Differential/F2P": 13,
+      "Impl/Regression": 1
+    },
+    "Learned Generators": {
+      "Impl/Regression": 10,
+      "Reference/Gold-Pool": 5,
+      "Candidate-Consensus": 1
+    },
+    "Oracle & Assertion": {
+      "Spec/Multi-Impl": 3,
+      "Candidate-Consensus": 4,
+      "Impl/Regression": 9
+    },
+    "PR Regression & Evolution": {
+      "Differential/F2P": 2,
+      "Impl/Regression": 10
+    },
+    "Property & Metamorphic": {
+      "Property/MR": 8
+    },
+    "Requirements & Acceptance": {
+      "Spec/Multi-Impl": 9
+    },
+    "Unit & Repository": {
+      "Impl/Regression": 51
+    }
+  },
+  "setting_x_access": {
+    "API, Service & GUI": {
+      "Spec+Context/Hybrid": 8,
+      "Code-Conditioned": 3,
+      "Spec/NL-Only": 1,
+      "Live UI State": 3
+    },
+    "Algorithmic & RL Verifiers": {
+      "Code-Conditioned": 3,
+      "Spec/NL-Only": 5,
+      "Spec+Context/Hybrid": 7
+    },
+    "Fuzzing & Input Infra": {
+      "Code-Conditioned": 10
+    },
+    "Issue Repro & Discovery": {
+      "Issue/Change-Diff": 12,
+      "Spec+Context/Hybrid": 1,
+      "Code-Conditioned": 1
+    },
+    "Learned Generators": {
+      "Code-Conditioned": 10,
+      "Spec/NL-Only": 1,
+      "Spec+Context/Hybrid": 5
+    },
+    "Oracle & Assertion": {
+      "Spec+Context/Hybrid": 6,
+      "Code-Conditioned": 9,
+      "Spec/NL-Only": 1
+    },
+    "PR Regression & Evolution": {
+      "Issue/Change-Diff": 9,
+      "Code-Conditioned": 3
+    },
+    "Property & Metamorphic": {
+      "Spec/NL-Only": 1,
+      "Spec+Context/Hybrid": 7
+    },
+    "Requirements & Acceptance": {
+      "Spec/NL-Only": 5,
+      "Spec+Context/Hybrid": 4
+    },
+    "Unit & Repository": {
+      "Code-Conditioned": 51
+    }
+  },
+  "sensitivity_pr_vs_all": {
+    "n_all": 166,
+    "n_peer_reviewed": 119,
+    "n_preprint": 47,
+    "oracle_all": {
+      "Impl/Regression": {
+        "count": 95,
+        "pct": 57.2
+      },
+      "Spec/Multi-Impl": {
+        "count": 15,
+        "pct": 9.0
+      },
+      "Candidate-Consensus": {
+        "count": 6,
+        "pct": 3.6
+      },
+      "Property/MR": {
+        "count": 9,
+        "pct": 5.4
+      },
+      "Differential/F2P": {
+        "count": 15,
+        "pct": 9.0
+      },
+      "Reference/Gold-Pool": {
+        "count": 15,
+        "pct": 9.0
+      },
+      "Human-Interactive": {
+        "count": 1,
+        "pct": 0.6
+      },
+      "Crash/Sanitizer": {
+        "count": 10,
+        "pct": 6.0
+      }
+    },
+    "oracle_pr": {
+      "Impl/Regression": {
+        "count": 72,
+        "pct": 60.5
+      },
+      "Spec/Multi-Impl": {
+        "count": 10,
+        "pct": 8.4
+      },
+      "Candidate-Consensus": {
+        "count": 2,
+        "pct": 1.7
+      },
+      "Property/MR": {
+        "count": 5,
+        "pct": 4.2
+      },
+      "Differential/F2P": {
+        "count": 9,
+        "pct": 7.6
+      },
+      "Reference/Gold-Pool": {
+        "count": 13,
+        "pct": 10.9
+      },
+      "Human-Interactive": {
+        "count": 1,
+        "pct": 0.8
+      },
+      "Crash/Sanitizer": {
+        "count": 7,
+        "pct": 5.9
+      }
+    },
+    "oracle_preprint": {
+      "Impl/Regression": {
+        "count": 23,
+        "pct": 48.9
+      },
+      "Spec/Multi-Impl": {
+        "count": 5,
+        "pct": 10.6
+      },
+      "Candidate-Consensus": {
+        "count": 4,
+        "pct": 8.5
+      },
+      "Property/MR": {
+        "count": 4,
+        "pct": 8.5
+      },
+      "Differential/F2P": {
+        "count": 6,
+        "pct": 12.8
+      },
+      "Reference/Gold-Pool": {
+        "count": 2,
+        "pct": 4.3
+      },
+      "Crash/Sanitizer": {
+        "count": 3,
+        "pct": 6.4
+      }
+    },
+    "access_all": {
+      "Code-Conditioned": {
+        "count": 90,
+        "pct": 54.2
+      },
+      "Spec/NL-Only": {
+        "count": 14,
+        "pct": 8.4
+      },
+      "Spec+Context/Hybrid": {
+        "count": 38,
+        "pct": 22.9
+      },
+      "Issue/Change-Diff": {
+        "count": 21,
+        "pct": 12.7
+      },
+      "Live UI State": {
+        "count": 3,
+        "pct": 1.8
+      }
+    },
+    "access_pr": {
+      "Code-Conditioned": {
+        "count": 70,
+        "pct": 58.8
+      },
+      "Spec+Context/Hybrid": {
+        "count": 26,
+        "pct": 21.8
+      },
+      "Spec/NL-Only": {
+        "count": 9,
+        "pct": 7.6
+      },
+      "Issue/Change-Diff": {
+        "count": 11,
+        "pct": 9.2
+      },
+      "Live UI State": {
+        "count": 3,
+        "pct": 2.5
+      }
+    },
+    "access_preprint": {
+      "Code-Conditioned": {
+        "count": 20,
+        "pct": 42.6
+      },
+      "Spec/NL-Only": {
+        "count": 5,
+        "pct": 10.6
+      },
+      "Spec+Context/Hybrid": {
+        "count": 12,
+        "pct": 25.5
+      },
+      "Issue/Change-Diff": {
+        "count": 10,
+        "pct": 21.3
+      }
+    }
+  }
+}

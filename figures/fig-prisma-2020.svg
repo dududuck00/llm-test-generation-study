@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540.0pt" height="295.0pt" viewBox="0 0 540.0 295.0">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="6.00" y="6.00" width="528.00" height="283.00" rx="4.00" fill="white" stroke="#DCE4EC" stroke-width="0.80"/>
+<text x="16.00" y="21.00" font-family="Helvetica,Arial,sans-serif" font-size="9.00" font-weight="bold" font-style="normal" fill="#1F4E79" text-anchor="start">PRISMA 2020 Study Identification, Screening, and Inclusion Flow</text>
+<text x="524.00" y="21.00" font-family="Helvetica,Arial,sans-serif" font-size="7.20" font-weight="normal" font-style="italic" fill="#5A6B7C" text-anchor="end">Cutoff: Nov 21, 2026</text>
+<rect x="18.00" y="32.00" width="240.00" height="62.00" rx="3.00" fill="#EAF2FA" stroke="#1F4E79" stroke-width="0.90"/>
+<text x="138.00" y="45.00" font-family="Helvetica,Arial,sans-serif" font-size="7.40" font-weight="bold" font-style="normal" fill="#1F4E79" text-anchor="middle">Records identified from databases (n = 3,228)</text>
+<text x="138.00" y="59.00" font-family="Helvetica,Arial,sans-serif" font-size="6.50" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">OpenAlex: 1,466   |   Crossref: 600</text>
+<text x="138.00" y="69.00" font-family="Helvetica,Arial,sans-serif" font-size="6.50" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">OpenAIRE: 597   |   arXiv: 565</text>
+<text x="138.00" y="84.00" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="normal" font-style="italic" fill="#5A6B7C" text-anchor="middle">Duplicates removed prior to screening: n = 848</text>
+<rect x="18.00" y="110.00" width="240.00" height="38.00" rx="3.00" fill="white" stroke="#1F4E79" stroke-width="0.85"/>
+<text x="138.00" y="125.00" font-family="Helvetica,Arial,sans-serif" font-size="7.30" font-weight="bold" font-style="normal" fill="#1E2D3B" text-anchor="middle">Records screened (title &amp; abstract): n = 2,380</text>
+<text x="138.00" y="138.00" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="middle">Deterministic topical eligibility criteria applied</text>
+<rect x="284.00" y="110.00" width="238.00" height="38.00" rx="3.00" fill="#FDF0EB" stroke="#B84A39" stroke-width="0.80"/>
+<text x="403.00" y="125.00" font-family="Helvetica,Arial,sans-serif" font-size="7.20" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="middle">Excluded at title/abstract: n = 930</text>
+<text x="403.00" y="138.00" font-family="Helvetica,Arial,sans-serif" font-size="6.10" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Non-research, no LLM/test focus, non-SW, LLM-as-SUT</text>
+<rect x="18.00" y="164.00" width="240.00" height="38.00" rx="3.00" fill="white" stroke="#1F4E79" stroke-width="0.85"/>
+<text x="138.00" y="179.00" font-family="Helvetica,Arial,sans-serif" font-size="7.30" font-weight="bold" font-style="normal" fill="#1E2D3B" text-anchor="middle">Reports assessed for eligibility: n = 1,450</text>
+<text x="138.00" y="192.00" font-family="Helvetica,Arial,sans-serif" font-size="6.60" font-weight="bold" font-style="normal" fill="#1B7A6E" text-anchor="middle">Included from database search: n = 139</text>
+<rect x="284.00" y="164.00" width="238.00" height="54.00" rx="3.00" fill="#FDF0EB" stroke="#B84A39" stroke-width="0.80"/>
+<text x="403.00" y="176.00" font-family="Helvetica,Arial,sans-serif" font-size="7.20" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="middle">Excluded at eligibility (n = 1,311)</text>
+<text x="292.00" y="187.00" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Out of scope / non-synthesis / short: 624</text>
+<text x="292.00" y="195.20" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Non-core venue / overlapping preprint: 537</text>
+<text x="292.00" y="203.40" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Duplicate family / secondary review: 53</text>
+<text x="292.00" y="211.60" font-family="Helvetica,Arial,sans-serif" font-size="6.00" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">- Archived in-scope (saturation core): 97</text>
+<rect x="284.00" y="32.00" width="238.00" height="62.00" rx="3.00" fill="#FDF7E7" stroke="#C97A16" stroke-width="0.85"/>
+<text x="403.00" y="45.00" font-family="Helvetica,Arial,sans-serif" font-size="7.30" font-weight="bold" font-style="normal" fill="#C97A16" text-anchor="middle">Backward/forward snowballing &amp; venue watch</text>
+<text x="403.00" y="59.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Additional records assessed: n = 39</text>
+<text x="403.00" y="69.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Excluded (retracted / HW-RTL / self-preprint): n = 3</text>
+<text x="403.00" y="79.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Included via snowballing &amp; venue watch: n = 36</text>
+<rect x="18.00" y="232.00" width="504.00" height="46.00" rx="4.00" fill="#E6F4F1" stroke="#1B7A6E" stroke-width="1.00"/>
+<text x="270.00" y="248.00" font-family="Helvetica,Arial,sans-serif" font-size="8.40" font-weight="bold" font-style="normal" fill="#1B7A6E" text-anchor="middle">Final Included Synthesis Corpus: N = 175 External Studies</text>
+<text x="270.00" y="262.00" font-family="Helvetica,Arial,sans-serif" font-size="6.90" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="middle">Primary Studies: 166  |  Prior Secondary Studies/Roadmaps: 9  |  Peer-Reviewed: 124 (70.9%)</text>
+<polyline points="138.00,94.00 138.00,110.00" fill="none" stroke="#1F4E79" stroke-width="0.85"/>
+<polygon points="136.04,105.62 138.00,110.00 139.96,105.62" fill="#1F4E79" stroke="none" stroke-width="0.60"/>
+<polyline points="258.00,129.00 284.00,129.00" fill="none" stroke="#B84A39" stroke-width="0.85"/>
+<polygon points="279.62,130.96 284.00,129.00 279.62,127.04" fill="#B84A39" stroke="none" stroke-width="0.60"/>
+<polyline points="138.00,148.00 138.00,164.00" fill="none" stroke="#1F4E79" stroke-width="0.85"/>
+<polygon points="136.04,159.62 138.00,164.00 139.96,159.62" fill="#1F4E79" stroke="none" stroke-width="0.60"/>
+<polyline points="258.00,183.00 284.00,183.00" fill="none" stroke="#B84A39" stroke-width="0.85"/>
+<polygon points="279.62,184.96 284.00,183.00 279.62,181.04" fill="#B84A39" stroke="none" stroke-width="0.60"/>
+<polyline points="138.00,202.00 138.00,232.00" fill="none" stroke="#1B7A6E" stroke-width="1.00"/>
+<polygon points="136.00,227.53 138.00,232.00 140.00,227.53" fill="#1B7A6E" stroke="none" stroke-width="0.60"/>
+<polyline points="522.00,63.00 530.00,63.00 530.00,255.00 522.00,255.00" fill="none" stroke="#C97A16" stroke-width="0.90" stroke-dasharray="3 2"/>
+<polygon points="526.41,253.03 522.00,255.00 526.41,256.97" fill="#C97A16" stroke="none" stroke-width="0.60"/>
+</svg>

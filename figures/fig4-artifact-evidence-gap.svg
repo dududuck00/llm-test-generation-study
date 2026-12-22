@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540.0pt" height="286.0pt" viewBox="0 0 540.0 286.0">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="4.00" y="4.00" width="532.00" height="224.00" rx="4.00" fill="white" stroke="#DCE4EC" stroke-width="0.80"/>
+<text x="12.00" y="20.00" font-family="Helvetica,Arial,sans-serif" font-size="8.40" font-weight="bold" font-style="normal" fill="#1F4E79" text-anchor="start">Empirical Artifact-vs.-Evidence Gap (Strictly Within-Study Paired Measurements; Not Cross-Study Pooled)</text>
+<rect x="12.00" y="27.00" width="8.00" height="6.50" fill="#1B7A6E" stroke="none" stroke-width="0.75"/>
+<text x="23.00" y="33.00" font-family="Helvetica,Arial,sans-serif" font-size="6.70" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">Surface / Operational Signal (Valid, Pass, Builds, Single-Ref, Accepted)</text>
+<rect x="284.00" y="27.00" width="8.00" height="6.50" fill="#B84A39" stroke="none" stroke-width="0.75"/>
+<text x="295.00" y="33.00" font-family="Helvetica,Arial,sans-serif" font-size="6.70" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">Stricter Behavioral / Value Signal (Mut. Kill, Joint Multi-Impl, Cov. Gain, Privacy)</text>
+<polyline points="178.00,42.00 178.00,208.00" fill="none" stroke="#DCE4EC" stroke-width="0.50"/>
+<text x="178.00" y="218.00" font-family="Helvetica,Arial,sans-serif" font-size="6.60" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="middle">0%</text>
+<polyline points="236.00,42.00 236.00,208.00" fill="none" stroke="#DCE4EC" stroke-width="0.50"/>
+<text x="236.00" y="218.00" font-family="Helvetica,Arial,sans-serif" font-size="6.60" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="middle">20%</text>
+<polyline points="294.00,42.00 294.00,208.00" fill="none" stroke="#DCE4EC" stroke-width="0.50"/>
+<text x="294.00" y="218.00" font-family="Helvetica,Arial,sans-serif" font-size="6.60" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="middle">40%</text>
+<polyline points="352.00,42.00 352.00,208.00" fill="none" stroke="#DCE4EC" stroke-width="0.50"/>
+<text x="352.00" y="218.00" font-family="Helvetica,Arial,sans-serif" font-size="6.60" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="middle">60%</text>
+<polyline points="410.00,42.00 410.00,208.00" fill="none" stroke="#DCE4EC" stroke-width="0.50"/>
+<text x="410.00" y="218.00" font-family="Helvetica,Arial,sans-serif" font-size="6.60" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="middle">80%</text>
+<polyline points="468.00,42.00 468.00,208.00" fill="none" stroke="#DCE4EC" stroke-width="0.50"/>
+<text x="468.00" y="218.00" font-family="Helvetica,Arial,sans-serif" font-size="6.60" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="middle">100%</text>
+<rect x="10.00" y="45.00" width="520.00" height="30.00" fill="#F6F9FC" stroke="none" stroke-width="0.75"/>
+<text x="14.00" y="57.00" font-family="Helvetica,Arial,sans-serif" font-size="7.50" font-weight="bold" font-style="normal" fill="#1E2D3B" text-anchor="start">TestSuiteBench (2026)</text>
+<text x="14.00" y="68.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="start">165 apps; spec-only; Claude Opus 5</text>
+<rect x="178.00" y="49.00" width="278.69" height="10.00" rx="1.50" fill="#1B7A6E" stroke="none" stroke-width="0.75"/>
+<text x="452.69" y="56.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="end">Ref. Validity: 96.1%</text>
+<rect x="178.00" y="61.00" width="160.95" height="10.00" rx="1.50" fill="#B84A39" stroke="none" stroke-width="0.75"/>
+<text x="334.95" y="68.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="end">Req. Mutation Score: 55.5%</text>
+<rect x="477.00" y="52.00" width="48.00" height="16.00" rx="3.00" fill="#FDF0EB" stroke="#B84A39" stroke-width="0.60"/>
+<text x="501.00" y="62.50" font-family="Helvetica,Arial,sans-serif" font-size="6.90" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="middle">-40.6 pp</text>
+<rect x="10.00" y="77.00" width="520.00" height="30.00" fill="white" stroke="none" stroke-width="0.75"/>
+<text x="14.00" y="89.00" font-family="Helvetica,Arial,sans-serif" font-size="7.50" font-weight="bold" font-style="normal" fill="#1E2D3B" text-anchor="start">Req2Test-Bench (2026)</text>
+<text x="14.00" y="100.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="start">8 repos, 5 langs; target-hidden BDD</text>
+<rect x="178.00" y="81.00" width="240.12" height="10.00" rx="1.50" fill="#1B7A6E" stroke="none" stroke-width="0.75"/>
+<text x="414.12" y="88.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="end">Pass@1: 82.8%</text>
+<rect x="178.00" y="93.00" width="98.02" height="10.00" rx="1.50" fill="#B84A39" stroke="none" stroke-width="0.75"/>
+<text x="280.02" y="100.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="start">KillComplete@1: 33.8%</text>
+<rect x="477.00" y="84.00" width="48.00" height="16.00" rx="3.00" fill="#FDF0EB" stroke="#B84A39" stroke-width="0.60"/>
+<text x="501.00" y="94.50" font-family="Helvetica,Arial,sans-serif" font-size="6.90" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="middle">-49.0 pp*</text>
+<rect x="10.00" y="109.00" width="520.00" height="30.00" fill="#F6F9FC" stroke="none" stroke-width="0.75"/>
+<text x="14.00" y="121.00" font-family="Helvetica,Arial,sans-serif" font-size="7.50" font-weight="bold" font-style="normal" fill="#1E2D3B" text-anchor="start">TestPrism (2026)</text>
+<text x="14.00" y="132.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="start">300 tasks, 3,000 impls; Claude Fable 5.1</text>
+<rect x="178.00" y="113.00" width="173.04" height="10.00" rx="1.50" fill="#1B7A6E" stroke="none" stroke-width="0.75"/>
+<text x="347.04" y="120.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="end">Single-Ref F2P: 59.7%</text>
+<rect x="178.00" y="125.00" width="81.20" height="10.00" rx="1.50" fill="#B84A39" stroke="none" stroke-width="0.75"/>
+<text x="263.20" y="132.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="start">Multi-Impl Joint: 28.0%</text>
+<rect x="477.00" y="116.00" width="48.00" height="16.00" rx="3.00" fill="#FDF0EB" stroke="#B84A39" stroke-width="0.60"/>
+<text x="501.00" y="126.50" font-family="Helvetica,Arial,sans-serif" font-size="6.90" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="middle">-31.7 pp</text>
+<rect x="10.00" y="141.00" width="520.00" height="30.00" fill="white" stroke="none" stroke-width="0.75"/>
+<text x="14.00" y="153.00" font-family="Helvetica,Arial,sans-serif" font-size="7.50" font-weight="bold" font-style="normal" fill="#1E2D3B" text-anchor="start">TestGen-LLM (Meta, 2024)</text>
+<text x="14.00" y="164.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="start">86 Kotlin classes; regression funnel</text>
+<rect x="178.00" y="145.00" width="217.50" height="10.00" rx="1.50" fill="#1B7A6E" stroke="none" stroke-width="0.75"/>
+<text x="391.50" y="152.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="end">Builds: 75.0% (Passes: 57.0%)</text>
+<rect x="178.00" y="157.00" width="72.50" height="10.00" rx="1.50" fill="#B84A39" stroke="none" stroke-width="0.75"/>
+<text x="254.50" y="164.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="start">Adds Coverage: 25.0%</text>
+<rect x="477.00" y="148.00" width="48.00" height="16.00" rx="3.00" fill="#FDF0EB" stroke="#B84A39" stroke-width="0.60"/>
+<text x="501.00" y="158.50" font-family="Helvetica,Arial,sans-serif" font-size="6.90" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="middle">-50.0 pp</text>
+<rect x="10.00" y="173.00" width="520.00" height="30.00" fill="#F6F9FC" stroke="none" stroke-width="0.75"/>
+<text x="14.00" y="185.00" font-family="Helvetica,Arial,sans-serif" font-size="7.50" font-weight="bold" font-style="normal" fill="#1E2D3B" text-anchor="start">Meta ACH (2025)</text>
+<text x="14.00" y="196.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#5A6B7C" text-anchor="start">571 privacy-hardening tests reviewed</text>
+<rect x="178.00" y="177.00" width="211.70" height="10.00" rx="1.50" fill="#1B7A6E" stroke="none" stroke-width="0.75"/>
+<text x="385.70" y="184.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="end">Engineer Accepted: 73.0%</text>
+<rect x="178.00" y="189.00" width="104.40" height="10.00" rx="1.50" fill="#B84A39" stroke="none" stroke-width="0.75"/>
+<text x="286.40" y="196.50" font-family="Helvetica,Arial,sans-serif" font-size="6.40" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="start">Judged Privacy-Relevant: 36.0%</text>
+<rect x="477.00" y="180.00" width="48.00" height="16.00" rx="3.00" fill="#FDF0EB" stroke="#B84A39" stroke-width="0.60"/>
+<text x="501.00" y="190.50" font-family="Helvetica,Arial,sans-serif" font-size="6.90" font-weight="bold" font-style="normal" fill="#B84A39" text-anchor="middle">-37.0 pp</text>
+<text x="12.00" y="224.00" font-family="Helvetica,Arial,sans-serif" font-size="5.90" font-weight="normal" font-style="italic" fill="#5A6B7C" text-anchor="start">*Req2Test-Bench Pass@1 excludes infra failures from its denominator, whereas KillComplete@1 uses all planned instances; both are reported verbatim.</text>
+<rect x="4.00" y="233.00" width="263.00" height="49.00" rx="4.00" fill="#F2EEF9" stroke="#6B5294" stroke-width="0.80"/>
+<text x="12.00" y="246.00" font-family="Helvetica,Arial,sans-serif" font-size="7.30" font-weight="bold" font-style="normal" fill="#6B5294" text-anchor="start">Proxy Metric Aggregation Paradox (Zhao et al., ISSTA 2026)</text>
+<text x="12.00" y="257.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">Defects4J v3 (318 methods, 11 models, fixed-code regression):</text>
+<text x="12.00" y="266.50" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">Model-mean branch cov vs. fault detection: r = 0.861 (Kendall 0.761)</text>
+<text x="12.00" y="276.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">Within-model candidate ranking: r &lt; 0.20; weakens on buggy code.</text>
+<rect x="273.00" y="233.00" width="263.00" height="49.00" rx="4.00" fill="#FDF7E7" stroke="#C97A16" stroke-width="0.80"/>
+<text x="281.00" y="246.00" font-family="Helvetica,Arial,sans-serif" font-size="7.30" font-weight="bold" font-style="normal" fill="#C97A16" text-anchor="start">Bug Solidification &amp; Cost Dispersion (2026 Studies)</text>
+<text x="281.00" y="257.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">Regression Risk (145 SciPy/Qiskit/pandas PRs): 8.4%-16.9% of</text>
+<text x="281.00" y="266.50" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">mutant-test pairs pass buggy mutant &amp; reject original clean code.</text>
+<text x="281.00" y="276.00" font-family="Helvetica,Arial,sans-serif" font-size="6.30" font-weight="normal" font-style="normal" fill="#1E2D3B" text-anchor="start">Cost span: $0.14/issue (ReProAgent) to $10.56/app (TestSuiteBench).</text>
+</svg>
